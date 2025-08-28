@@ -14,4 +14,11 @@ export default {
   description: "Demo showcasing Vike",
 
   extends: vikeReact,
+  passToClient: [
+    "localeId",
+    "metadata",
+    "messages"
+  ],
+  prerender: true,
+  ssr: true,
 } satisfies Config;
